@@ -75,7 +75,7 @@ export const FaqPage = () => {
       <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 text-center text-xs space-y-2">
         <h4 className="font-bold text-gray-900">Still have questions?</h4>
         <p className="text-gray-600">
-          Reach our dedicated support team at <a href="mailto:contact@extramart.online" className="text-brand-primary font-bold underline">contact@extramart.online</a> or call toll-free at <strong>1800-202-9832</strong>.
+          Reach our dedicated support team at <a href="mailto:contact@extramart.online" className="text-brand-primary font-bold underline">contact@extramart.online</a> or call us at <a href="tel:+919456348960" className="font-bold text-gray-900 hover:underline">+919456348960</a>.
         </p>
       </div>
     </div>

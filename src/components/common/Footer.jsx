@@ -119,11 +119,11 @@ export const Footer = () => {
           <div className="md:border-l md:border-gray-700 md:pl-6">
             <h4 className="text-gray-400 font-bold uppercase tracking-wider text-[11px] mb-3">Mail Us:</h4>
             <div className="text-xs text-gray-300 leading-relaxed space-y-1">
-              <p className="font-semibold text-white">Extra Mart Internet Private Limited,</p>
-              <p>Clove Embassy Tech Village,</p>
-              <p>Outer Ring Road, Devarabeesanahalli,</p>
-              <p>Bengaluru, 560103,</p>
-              <p>Karnataka, India</p>
+              <p className="font-semibold text-white">EXTRA MART</p>
+              <p>NO 5, PATHAVAN TRADING COMPANY,</p>
+              <p>UDAYARPALAYAM TK, 5TH CROSS, THIRUNAGAR,</p>
+              <p>JAYANKONDAM, TIRUCHIRAPALLI 621082,</p>
+              <p>India</p>
               <p className="pt-2">
                 <span className="text-gray-400">Support Email:</span><br />
                 <a href="mailto:contact@extramart.online" className="text-blue-400 hover:underline font-medium">
@@ -131,8 +131,10 @@ export const Footer = () => {
                 </a>
               </p>
               <p>
-                <span className="text-gray-400">Official Portal:</span><br />
-                <span className="text-amber-300 font-semibold">extramart.online</span>
+                <span className="text-gray-400">Website:</span><br />
+                <a href="https://www.extramart.online/" target="_blank" rel="noreferrer" className="text-amber-300 font-semibold hover:underline break-all">
+                  https://www.extramart.online/
+                </a>
               </p>
             </div>
           </div>
@@ -141,13 +143,13 @@ export const Footer = () => {
           <div>
             <h4 className="text-gray-400 font-bold uppercase tracking-wider text-[11px] mb-3">Registered Office Address:</h4>
             <div className="text-xs text-gray-300 leading-relaxed space-y-1">
-              <p className="font-semibold text-white">Extra Mart Internet Private Limited,</p>
-              <p>Outer Ring Road, Bellandur,</p>
-              <p>Bengaluru, 560103,</p>
-              <p>Karnataka, India</p>
-              <p className="text-[11px] text-gray-400 pt-1">CIN: U51109KA2024PTC198234</p>
-              <p className="text-[11px] text-gray-400">
-                Telephone: <a href="tel:18002029832" className="text-blue-400 hover:underline">1800-202-9832</a>
+              <p className="font-semibold text-white">EXTRA MART</p>
+              <p>NO 5, PATHAVAN TRADING COMPANY,</p>
+              <p>UDAYARPALAYAM TK, 5TH CROSS, THIRUNAGAR,</p>
+              <p>JAYANKONDAM, TIRUCHIRAPALLI 621082,</p>
+              <p>India</p>
+              <p className="text-[11px] text-gray-400 pt-2">
+                Phone: <a href="tel:+919456348960" className="text-blue-400 hover:underline font-medium">+919456348960</a>
               </p>
             </div>
           </div>

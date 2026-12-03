@@ -86,26 +86,28 @@ export const AboutPage = () => {
       {/* Corporate & Operations Info */}
       <div className="bg-white rounded-lg border border-gray-200 p-6 sm:p-8 space-y-4 text-xs text-gray-700 leading-relaxed shadow-sm">
         <h3 className="text-sm font-bold text-gray-900 uppercase tracking-wider">
-          Company Overview & Corporate Headquarters
+          Company Overview & Registered Office
         </h3>
         <p>
-          <strong>Extra Mart Internet Private Limited</strong> operates <strong>extramart.online</strong>, delivering high-grade groceries and daily staples across key metro regions. By combining automated micro-fulfillment centers with direct sourcing from farmers and fast-moving consumer goods (FMCG) brand partners like Amul, Tata, Aashirvaad, and HUL, Extra Mart removes unnecessary middleman margins, passing the savings directly back to consumers.
+          <strong>EXTRA MART</strong> operates <a href="https://www.extramart.online/" target="_blank" rel="noreferrer" className="text-brand-primary font-semibold underline">https://www.extramart.online/</a>, delivering high-grade groceries and daily staples directly to customers. By combining streamlined fulfillment with direct sourcing from farmers and fast-moving consumer goods (FMCG) brand partners like Amul, Tata, Aashirvaad, and HUL, Extra Mart removes unnecessary middleman margins, passing the savings directly back to consumers.
         </p>
         <div className="pt-2 border-t grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <h4 className="font-bold text-gray-900">Registered Office:</h4>
+            <h4 className="font-bold text-gray-900">Registered Business Address:</h4>
             <p className="text-gray-600">
-              Extra Mart Internet Private Limited<br />
-              Clove Embassy Tech Village, Outer Ring Road, Bellandur<br />
-              Bengaluru, Karnataka 560103, India
+              <strong>Legal Business Name:</strong> EXTRA MART<br />
+              NO 5, PATHAVAN TRADING COMPANY,<br />
+              UDAYARPALAYAM TK, 5TH CROSS, THIRUNAGAR,<br />
+              JAYANKONDAM, TIRUCHIRAPALLI 621082,<br />
+              India
             </p>
           </div>
           <div>
             <h4 className="font-bold text-gray-900">Official Communications:</h4>
             <p className="text-gray-600">
+              Business Phone: <a href="tel:+919456348960" className="text-brand-primary font-semibold hover:underline">+919456348960</a><br />
               Customer Support: <a href="mailto:contact@extramart.online" className="text-brand-primary underline">contact@extramart.online</a><br />
-              Website: <strong className="text-gray-900">extramart.online</strong><br />
-              CIN: U51109KA2024PTC198234
+              Website: <a href="https://www.extramart.online/" target="_blank" rel="noreferrer" className="text-brand-primary font-semibold underline">https://www.extramart.online/</a>
             </p>
           </div>
         </div>

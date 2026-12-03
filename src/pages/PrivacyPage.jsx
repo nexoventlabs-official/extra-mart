@@ -14,7 +14,7 @@ export const PrivacyPage = () => {
         <section className="space-y-2">
           <h2 className="font-bold text-gray-900 text-base">1. Information We Collect</h2>
           <p>
-            When you register, place orders, or browse on <strong>extramart.online</strong>, we collect personal information necessary to deliver your supermarket orders: delivery address, PIN code, contact phone number, and support email communications.
+            When you register, place orders, or browse on <a href="https://www.extramart.online/" target="_blank" rel="noreferrer" className="font-semibold text-brand-primary underline">https://www.extramart.online/</a>, we collect personal information necessary to deliver your supermarket orders: delivery address, PIN code, contact phone number, and support email communications.
           </p>
         </section>
 
@@ -37,7 +37,15 @@ export const PrivacyPage = () => {
           <p>
             If you have questions regarding data privacy or wish to request data deletion, write to us at:
             <br />
+            <strong>Legal Business Name:</strong> EXTRA MART
+            <br />
+            <strong>Phone:</strong> <a href="tel:+919456348960" className="text-brand-primary underline">+919456348960</a>
+            <br />
             <strong>Email:</strong> <a href="mailto:contact@extramart.online" className="text-brand-primary underline">contact@extramart.online</a>
+            <br />
+            <strong>Website:</strong> <a href="https://www.extramart.online/" target="_blank" rel="noreferrer" className="text-brand-primary underline">https://www.extramart.online/</a>
+            <br />
+            <strong>Address:</strong> NO 5, PATHAVAN TRADING COMPANY, UDAYARPALAYAM TK, 5TH CROSS, THIRUNAGAR, JAYANKONDAM, TIRUCHIRAPALLI 621082, India.
           </p>
         </section>
       </div>

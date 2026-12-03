@@ -84,23 +84,28 @@ export const ContactPage = () => {
               <Globe className="w-5 h-5" />
             </div>
             <div>
-              <h3 className="text-xs font-bold text-gray-500 uppercase tracking-wider">Official Website Portal</h3>
-              <span className="text-sm font-bold text-gray-900 block mt-0.5">
-                extramart.online
-              </span>
+              <h3 className="text-xs font-bold text-gray-500 uppercase tracking-wider">Official Website</h3>
+              <a
+                href="https://www.extramart.online/"
+                target="_blank"
+                rel="noreferrer"
+                className="text-sm font-bold text-brand-primary hover:underline block mt-0.5 break-all"
+              >
+                https://www.extramart.online/
+              </a>
               <p className="text-[11px] text-gray-400 mt-0.5">SSL 256-bit Certified Secure E-Commerce</p>
             </div>
           </div>
 
-          {/* Toll Free Phone */}
+          {/* Business Phone */}
           <div className="bg-white p-5 rounded-lg border border-gray-200 shadow-sm flex items-start gap-3">
             <div className="w-10 h-10 rounded-full bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
               <Phone className="w-5 h-5" />
             </div>
             <div>
-              <h3 className="text-xs font-bold text-gray-500 uppercase tracking-wider">Toll-Free Customer Helpline</h3>
-              <a href="tel:18002029832" className="text-sm font-bold text-gray-900 hover:text-brand-primary block mt-0.5">
-                1800-202-9832
+              <h3 className="text-xs font-bold text-gray-500 uppercase tracking-wider">Business Phone Number</h3>
+              <a href="tel:+919456348960" className="text-sm font-bold text-gray-900 hover:text-brand-primary block mt-0.5">
+                +919456348960
               </a>
               <p className="text-[11px] text-gray-400 mt-0.5">Available 7 days a week: 8:00 AM – 10:00 PM IST</p>
             </div>
@@ -112,14 +117,14 @@ export const ContactPage = () => {
               <MapPin className="w-5 h-5" />
             </div>
             <div className="text-xs space-y-1">
-              <h3 className="text-xs font-bold text-gray-500 uppercase tracking-wider">Registered Corporate Office</h3>
-              <p className="font-semibold text-gray-900">Extra Mart Internet Private Limited</p>
+              <h3 className="text-xs font-bold text-gray-500 uppercase tracking-wider">Registered Business Address</h3>
+              <p className="font-semibold text-gray-900">Legal Business Name: EXTRA MART</p>
               <p className="text-gray-600 leading-relaxed">
-                Buildings Alyssa, Begonia & Clove Embassy Tech Village,<br />
-                Outer Ring Road, Bellandur,<br />
-                Bengaluru, Karnataka 560103, India
+                NO 5, PATHAVAN TRADING COMPANY,<br />
+                UDAYARPALAYAM TK, 5TH CROSS, THIRUNAGAR,<br />
+                JAYANKONDAM, TIRUCHIRAPALLI 621082,<br />
+                India
               </p>
-              <p className="text-[11px] text-gray-400 pt-1">Corporate Identification Number: U51109KA2024PTC198234</p>
             </div>
           </div>
 

@@ -101,7 +101,7 @@ export const Header = () => {
               <span>•</span>
               <Link to="/contact" className="hover:text-white transition-colors">24x7 Support (contact@extramart.online)</Link>
               <span>•</span>
-              <span className="text-amber-300 font-semibold">extramart.online</span>
+              <a href="https://www.extramart.online/" className="text-amber-300 font-semibold hover:underline">www.extramart.online</a>
             </div>
           </div>
         </div>

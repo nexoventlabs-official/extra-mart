@@ -14,7 +14,7 @@ export const TermsPage = () => {
         <section className="space-y-2">
           <h2 className="font-bold text-gray-900 text-base">1. Agreement to Terms</h2>
           <p>
-            By accessing or placing an order on <strong>extramart.online</strong>, you agree to be bound by these Terms of Service. Extra Mart Internet Private Limited operates this online supermarket platform providing grocery delivery, fresh produce sales, and household goods.
+            By accessing or placing an order on <a href="https://www.extramart.online/" target="_blank" rel="noreferrer" className="font-semibold text-brand-primary underline">https://www.extramart.online/</a>, you agree to be bound by these Terms of Service. <strong>EXTRA MART</strong> operates this online supermarket platform providing grocery delivery, fresh produce sales, and household goods.
           </p>
         </section>
 
@@ -37,9 +37,15 @@ export const TermsPage = () => {
           <p>
             For legal inquiries, terms clarification, or corporate feedback, reach out to our grievance team at:
             <br />
+            <strong>Legal Business Name:</strong> EXTRA MART
+            <br />
+            <strong>Phone:</strong> <a href="tel:+919456348960" className="text-brand-primary underline">+919456348960</a>
+            <br />
             <strong>Email:</strong> <a href="mailto:contact@extramart.online" className="text-brand-primary underline">contact@extramart.online</a>
             <br />
-            <strong>Office:</strong> Extra Mart Internet Private Limited, Outer Ring Road, Bellandur, Bengaluru 560103, Karnataka, India.
+            <strong>Website:</strong> <a href="https://www.extramart.online/" target="_blank" rel="noreferrer" className="text-brand-primary underline">https://www.extramart.online/</a>
+            <br />
+            <strong>Address:</strong> NO 5, PATHAVAN TRADING COMPANY, UDAYARPALAYAM TK, 5TH CROSS, THIRUNAGAR, JAYANKONDAM, TIRUCHIRAPALLI 621082, India.
           </p>
         </section>
       </div>

@@ -41,7 +41,7 @@ A feature-rich, high-performance Flipkart-style supermarket e-commerce web appli
 
 - **Complete Informational & Legal Pages**:
   - About Us
-  - Contact Us (`contact@extramart.online`, 1800-202-9832, interactive support ticket form)
+  - Contact Us (`contact@extramart.online`, +919456348960, interactive support ticket form)
   - FAQ
   - Cancellation, Return & Refund Policy (24-hr fresh produce guarantee, 7-day packaged return)
   - Terms of Use & Privacy Policy
@@ -71,6 +71,8 @@ npm run build
 
 ## 📬 Contact & Support
 
-- **Website**: [extramart.online](https://extramart.online)
+- **Legal Business Name**: EXTRA MART
+- **Website**: [https://www.extramart.online/](https://www.extramart.online/)
 - **Email**: [contact@extramart.online](mailto:contact@extramart.online)
-- **Toll-Free**: 1800-202-9832
+- **Phone**: +919456348960
+- **Address**: NO 5, PATHAVAN TRADING COMPANY, UDAYARPALAYAM TK, 5TH CROSS, THIRUNAGAR, JAYANKONDAM, TIRUCHIRAPALLI 621082, India
