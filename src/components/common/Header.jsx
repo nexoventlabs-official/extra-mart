@@ -12,7 +12,6 @@ import {
   MapPin,
   ChevronDown,
   Clock,
-  Sparkles,
   Package,
   HelpCircle,
   LogOut,
@@ -87,11 +86,6 @@ export const Header = () => {
         <div className="bg-[#1C5BBA] text-white text-xs py-1.5 px-4 hidden md:block">
           <div className="max-w-7xl mx-auto flex items-center justify-between">
             <div className="flex items-center gap-4">
-              <span className="flex items-center gap-1.5 font-medium text-amber-300">
-                <Sparkles className="w-3.5 h-3.5" />
-                Extra Mart Supermarket Savings: Flat ₹100 OFF on orders above ₹999 with code <strong>FRESH100</strong>
-              </span>
-              <span className="text-blue-200">|</span>
               <span className="flex items-center gap-1 text-blue-100">
                 <Clock className="w-3.5 h-3.5" /> Express 2-Hour Delivery Slot Available
               </span>
