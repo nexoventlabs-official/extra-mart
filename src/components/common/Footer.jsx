@@ -119,7 +119,7 @@ export const Footer = () => {
           <div className="md:border-l md:border-gray-700 md:pl-6">
             <h4 className="text-gray-400 font-bold uppercase tracking-wider text-[11px] mb-3">Mail Us:</h4>
             <div className="text-xs text-gray-300 leading-relaxed space-y-1">
-              <p className="font-semibold text-white">EXTRA MART</p>
+              <p className="font-semibold text-white">EXTRA MART HYPER MARKET</p>
               <p>NO 5, PATHAVAN TRADING COMPANY,</p>
               <p>UDAYARPALAYAM TK, 5TH CROSS, THIRUNAGAR,</p>
               <p>JAYANKONDAM, TIRUCHIRAPALLI 621082,</p>
@@ -143,7 +143,7 @@ export const Footer = () => {
           <div>
             <h4 className="text-gray-400 font-bold uppercase tracking-wider text-[11px] mb-3">Registered Office Address:</h4>
             <div className="text-xs text-gray-300 leading-relaxed space-y-1">
-              <p className="font-semibold text-white">EXTRA MART</p>
+              <p className="font-semibold text-white">EXTRA MART HYPER MARKET</p>
               <p>NO 5, PATHAVAN TRADING COMPANY,</p>
               <p>UDAYARPALAYAM TK, 5TH CROSS, THIRUNAGAR,</p>
               <p>JAYANKONDAM, TIRUCHIRAPALLI 621082,</p>
@@ -182,7 +182,7 @@ export const Footer = () => {
 
           {/* Copyright */}
           <div className="text-center md:text-right text-gray-400 text-xs">
-            <span>© 2026 Extra Mart. All rights reserved.</span>
+            <span>© 2026 EXTRA MART HYPER MARKET. All rights reserved.</span>
           </div>
 
           {/* Payment Badges */}
@@ -200,10 +200,10 @@ export const Footer = () => {
       <div className="bg-[#0D1522] py-6 px-4 text-gray-400 text-[11px] border-t border-gray-800">
         <div className="max-w-7xl mx-auto space-y-3">
           <h5 className="font-bold text-gray-300 text-xs uppercase tracking-wider">
-            Extra Mart: India's Premier Online Supermarket & Grocery Store
+            EXTRA MART HYPER MARKET: India's Premier Online Supermarket & Grocery Store
           </h5>
           <p className="leading-relaxed">
-            Welcome to <strong>Extra Mart (extramart.online)</strong>, your trusted digital supermarket bringing farm-fresh vegetables, handpicked juicy fruits, pure dairy, daily staples (atta, dal, rice, edible oils), teatime munchies, beverages, and personal hygiene essentials directly to your doorstep. Powered by advanced cold-chain technology and dedicated 2-hour express delivery slots, Extra Mart guarantees supermarket-grade quality at unbeatable prices lower than your local kirana and traditional supermarket chains.
+            Welcome to <strong>EXTRA MART HYPER MARKET (extramart.online)</strong>, your trusted digital supermarket bringing farm-fresh vegetables, handpicked juicy fruits, pure dairy, daily staples (atta, dal, rice, edible oils), teatime munchies, beverages, and personal hygiene essentials directly to your doorstep. Powered by advanced cold-chain technology and dedicated 2-hour express delivery slots, EXTRA MART HYPER MARKET guarantees supermarket-grade quality at unbeatable prices lower than your local kirana and traditional supermarket chains.
           </p>
           <p className="leading-relaxed">
             Our catalog features household staples from trusted brands including Amul, Aashirvaad, Tata Sampann, India Gate, Fortune, Haldiram's, Nescafe, Dettol, Surf Excel, and Dove. Every fresh vegetable and fruit batch undergoes rigorous 3-step grading at our certified farm collection centers to guarantee zero chemical ripening and optimum freshness. For customer assistance, write to us 24x7 at <a href="mailto:contact@extramart.online" className="text-blue-400 underline">contact@extramart.online</a>.
